@@ -4,10 +4,28 @@ We are building a Ukrainian-language website for an insurance agency that acts a
 
 ## How we work
 
-- Track tasks and acceptance criteria in GitHub Issues. Before starting, assign the issue to yourself and leave a comment to let others know you’re working on it.
-- Create a branch from `main` for each issue. Use `<issue-number>-<short-name>`.
-- Open one PR per issue and include `Closes #<issue-number>`. The repository owner reviews the PR before it is merged.
-- Keep commit messages short, for example `feat: add insurance catalog (#2)`. Include verification results and screenshots for UI changes in the PR.
+### Tasks
+
+- Track work in GitHub Issues. Each issue contains the scope, dependencies, acceptance criteria, and verification expected in the PR.
+- Before starting, check the issue dependencies, make sure you’re assigned, and leave an update in the issue.
+
+### Branches & PRs
+
+- Merge into `main` through a PR reviewed by the repository owner. Work on a separate branch for each issue, using `<issue-number>-<short-name>`, for example `2-insurance-catalog`.
+- Open one focused PR per issue and include `Closes #<issue-number>`.
+- Include verification results. For UI changes, attach mobile and desktop screenshots.
+
+### Commits
+
+- Use `feat:`, `fix:`, `chore:`, `docs:`, or `test:` and include the issue number, for example `feat: add insurance catalog (#2)`.
+- Keep the subject within 72 characters.
+
+### Code
+
+- Frontend: plain TypeScript and JavaScript, with semantic HTML and CSS. Enable strict mode for TypeScript and use explicit types at data boundaries.
+- Backend: Node.js. Validate incoming requests on the server and keep service credentials in server-side environment variables.
+- Keep request handlers focused on HTTP input and output. Put consultation and delivery logic in separate functions that can be tested independently.
+- Use synthetic data in tests and exclude customer contact details from logs.
 
 ## Materials and scope for the first release
 
