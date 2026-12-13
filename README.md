@@ -1,17 +1,17 @@
-# Страхове агентство
+# Insurance Agency
 
-Розробляємо українськомовний сайт для страхового агентства-посередника. Відвідувач має зрозуміти роль агентства, вибрати напрям страхування й знайти спосіб звернутися. Агентство допомагає з підбором і оформленням. Поліс видає страховик, який розглядає страхові події та здійснює виплати за договором.
+We are building a Ukrainian-language website for an insurance agency that acts as an insurance intermediary. Visitors should be able to understand the agency’s role, choose a type of insurance, and find out how to get in touch. The agency helps customers compare options and arrange coverage. The insurer issues the policy, handles claims, and pays benefits under the policy terms.
 
-## Як ми працюємо
+## How we work
 
-- Задачі та критерії приймання ведемо в GitHub Issues. Перед початком познач себе як виконавця й напиши в задачі, що взяв її в роботу.
-- Створюй гілку від `main` для кожної задачі. Формат назви `<номер>-<коротка-назва>`.
-- Відкривай один PR на задачу й додавай `Closes #<номер>`. Перед злиттям потрібне рев’ю власника репозиторію.
-- Пиши короткі коміти, наприклад `feat: add insurance catalog (#2)`. У PR додай перевірки й скриншоти для змін інтерфейсу.
+- Track tasks and acceptance criteria in GitHub Issues. Before starting, assign the issue to yourself and leave a comment to let others know you’re working on it.
+- Create a branch from `main` for each issue. Use `<issue-number>-<short-name>`.
+- Open one PR per issue and include `Closes #<issue-number>`. The repository owner reviews the PR before it is merged.
+- Keep commit messages short, for example `feat: add insurance catalog (#2)`. Include verification results and screenshots for UI changes in the PR.
 
-## Матеріали й межі першої версії
+## Materials and scope for the first release
 
-- До першого PR додай команди локального запуску та перевірки.
-- Використовуй затверджені матеріали власника. Якщо бракує логотипа, контактів, реквізитів чи переліку партнерів, зазнач це у відповідній задачі.
-- Розробку й перевірку ведемо на синтетичних прикладах. Реальні клієнтські дані та секрети тримай поза репозиторієм, Issues, PR і логами.
-- Підключення заявок залежить від погодженого каналу, відповідального за обробку та тексту про приватність. До погодження перевіряємо сценарій у тестовому режимі.
+- Document how to run and verify the site locally in the first PR.
+- Use materials approved by the owner. If the logo, contact details, company details, or list of partner insurers is missing, note it in the relevant issue.
+- Use synthetic data for development and testing. Keep real customer data and secrets out of the repository, issues, PRs, and logs.
+- Connect live consultation submissions once the delivery channel, the person responsible for handling requests, and the privacy notice have been approved. Until then, verify the flow in test mode.
