@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Страхова агенція: допомагаємо порівняти пропозиції, пояснюємо умови та оформити страхування без зайвих клопотів."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Страхова агенція — підбір та оформлення страхування</title>
+    <link rel="stylesheet" href="./src/styles/main.css" />
+    <link rel="icon" type="svg/webp" href="/favicon.webp"/>
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <div class="container">
+        <a href="#" class="logo-link">
+          <img src="/logo.webp" alt="Страхова агенція" class="logo" />
+        </a>
+        <nav aria-label="Головна навігація">
+          <ul class="nav-list">
+            <li><a href="#role">Про нас</a></li>
+            <li><a href="#catalog">Види страхування</a></li>
+            <li><a href="#consultation">Консультація</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h1>Допомагаємо обрати та оформити страхування без зайвих клопотів</h1>
+          <p>
+            Ми працюємо як страховий посередник: порівнюємо пропозиції,
+            пояснюємо умови та допомагаємо оформити поліс. Саму страховку видає страхова компанія.
+          </p>
+          <a class="button" href="#catalog">Обрати тип страхування</a>
+        </div>
+      </section>
+
+      <section id="role" class="section">
+        <div class="container">
+          <h2>Як ми працюємо</h2>
+          <p>
+            <strong>Наша роль:</strong> допомогти вам порівняти варіанти та
+            організувати оформлення договору.
+          </p>
+          <p>
+            <strong>Роль страхової компанії:</strong> видає поліс, розглядає
+            страхові випадки та здійснює виплати за умовами договору.
+          </p>
+        </div>
+      </section>
+
+      <section id="catalog" class="section">
+        <div class="container">
+          <h2>Види страхування</h2>
+          <div id="catalog-list" class="catalog-grid"></div>
+        </div>
+      </section>
+
+      <section id="consultation" class="section">
+        <div class="container">
+          <h2>Консультація</h2>
+          <p>
+            Залиште запит на консультацію — ми допоможемо порівняти пропозиції та
+            пояснимо умови страхування.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2026 Страхова агенція (тестова версія)</p>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
