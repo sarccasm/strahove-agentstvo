@@ -33,3 +33,12 @@ We are building a Ukrainian-language website for an insurance agency that acts a
 - Use materials approved by the owner. If the logo, contact details, company details, or list of partner insurers is missing, note it in the relevant issue.
 - Use synthetic data for development and testing. Keep real customer data and secrets out of the repository, issues, PRs, and logs.
 - Connect live consultation submissions once the delivery channel, the person responsible for handling requests, and the privacy notice have been approved. Until then, verify the flow in test mode.
+
+## Local Development & Verification
+
+From the `frontend/` directory:
+```zsh terminal
+npm install
+npm run dev -- --host   # Start local dev server (also accessible on mobile)
+npx tsc --noEmit        # Type-check without emitting files
+npm run build           # Production build
